@@ -90,6 +90,7 @@ class ConveyorBelt:
             c.update()
 
         arrived = [c for c in self.moving_cargos if c.arrived]
+        arrived.sort(key=lambda c: c.x, reverse=True)
         for c in arrived:
             if len(self.collection_box) < self.max_box:
                 self.collection_box.append(c.type)
