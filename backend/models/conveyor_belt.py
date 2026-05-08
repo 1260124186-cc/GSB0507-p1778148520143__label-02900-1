@@ -104,13 +104,16 @@ class ConveyorBelt:
 
     def take_cargo(self) -> Optional[str]:
         """
-        从收集箱中取出最早到达的一个货物。
+        从收集箱中取出最后到达的一个货物。
+
+        收集箱视觉布局：先到达的在左上，后到达的在右下。
+        按照收集箱内的顺序取货，即从右下角（最后到达的）开始取。
 
         Returns:
             货物类型字符串，收集箱为空时返回 None。
         """
         if self.collection_box:
-            cargo_type = self.collection_box.pop(0)
+            cargo_type = self.collection_box.pop()
             logger.info(
                 "传送带 %d 取出货物 [%s]，剩余: %d",
                 self.belt_id + 1, cargo_type, len(self.collection_box),
