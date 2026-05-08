@@ -1,0 +1,54 @@
+{
+    "window": {
+        "title": "传送带货物分拣系统",
+        "design_width": 1400,
+        "design_height": 900,
+        "initial_width": 1400,
+        "initial_height": 900,
+        "min_width": 800,
+        "min_height": 600,
+        "fps": 60
+    },
+    "belt": {
+        "count": 3,
+        "width": 260,
+        "height": 50,
+        "start_x": 40,
+        "start_y": 140,
+        "spacing_y": 240,
+        "max_box": 10,
+        "spawn_interval": 150,
+        "cargo_speed": 0.8,
+        "cargo_size": 30,
+        "row_height": 80,
+        "element_gap": 16,
+        "box_width": 134,
+        "box_height": 62,
+        "pickup_btn_size": 46
+    },
+    "warehouse": {
+        "width": 130,
+        "height": 100,
+        "right_margin": 220,
+        "start_y": 110,
+        "spacing_y": 200,
+        "drop_btn_width": 42,
+        "drop_btn_height": 42,
+        "drop_btn_gap": 8
+    },
+    "robot": {
+        "count": 3,
+        "size": 48,
+        "speed": 5,
+        "start_x": 640,
+        "start_y": 170,
+        "spacing_y": 240,
+        "boundary_margin": 10
+    },
+    "cargo_types": ["red", "yellow", "blue"],
+    "cargo_names": {
+        "red": "红",
+        "yellow": "黄",
+        "blue": "蓝"
+    }
+}
